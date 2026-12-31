@@ -2365,7 +2365,7 @@ function endGame(cleared, reason) {
   $('#clNext').hidden = stageIdx >= STAGES.length - 1;
   S.shareText =
     `📞『オペレーターに繋げ！』STAGE${ST.id}【${TIERS[tierOf(ST)].name}】\n「${ST.title}」を ${time} で突破し、人間（${ST.operator}さん）に繋がった！\n` +
-    `ランク${rank}／やり直し${S.redials}回／入力ミス${S.scolds}回／たらい回し${S.loops}回\n#オペレーターに繋げ`;
+    `ランク${rank}／やり直し${S.redials}回／入力ミス${S.scolds}回／たらい回し${S.loops}回\n#オペレーターに繋げ #REDFREEGAMES`;
   el.clearOv.hidden = false;
   el.clearOv.scrollTop = 0;
 
